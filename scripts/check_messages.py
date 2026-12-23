@@ -11,7 +11,7 @@ placeholder such as {version} or \\(host) in the source is written as an
 ellipsis (…). Runs of whitespace compare as one space. QUICKSTART.txt is
 ASCII, so there it is "..." and apostrophes are straight.
 
-This is a drift detector, not a compiler. A source file it can't read is
+This is a drift detector, not a compiler, read that again. A source file it can't read is
 skipped with a warning instead of failing the check. Forms it doesn't read:
 Swift regex literals (/…/) containing a double quote, format strings built
 inside another macro (format!(concat!(…))), and messages joined any other way
